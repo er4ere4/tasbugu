@@ -1,0 +1,14 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": { "title": "Taşbuğu", "author": "er4ere4", "description": "Taşbuğu salep mağazası: WordPress ve WooCommerce demosu" },
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "features": { "networking": true },
+  "steps": [
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "woocommerce" } },
+    { "step": "installTheme", "themeData": { "resource": "url", "url": "https://er4ere4.github.io/tasbugu/wordpress/salep-demo.zip" } },
+    { "step": "setSiteLanguage", "language": "tr_TR" },
+    { "step": "runPHP", "code": "<?php require '/wordpress/wp-load.php'; wp_set_current_user( 1 ); salep_demo_install(); delete_transient( '_wc_activation_redirect' ); update_option( 'woocommerce_onboarding_profile', array( 'skipped' => true ) ); update_option( 'woocommerce_task_list_hidden', 'yes' );" },
+    { "step": "login" }
+  ]
+}
