@@ -1,9 +1,5 @@
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
-  // Ziyaretçi 'Animasyonları aç' dediyse cihazın hareketi azalt ayarı bu sitede uygulanmaz
-  const izin = (() => { try { return localStorage.getItem('hareket') === '1'; } catch { return false; } })();
-  document.documentElement.classList.toggle('hareket', izin);
-  const reduce = { get matches() { return !izin && matchMedia('(prefers-reduced-motion: reduce)').matches; } };
   const say = t => { $('#durum').textContent = t; };
   document.documentElement.classList.add('js');
 
@@ -29,7 +25,7 @@
     const from = +out.dataset.value, to = +input.dataset.price;
     out.dataset.value = to;
     cancelAnimationFrame(out._raf);
-    if (reduce.matches || from === to) { out.textContent = fmt(to); return; }
+    if (from === to) { out.textContent = fmt(to); return; }
     const t0 = performance.now();
     const step = t => {
       const k = Math.min(1, (t - t0) / 450), e = 1 - (1 - k) ** 3;
@@ -41,7 +37,7 @@
   document.querySelectorAll('.buy').forEach(f => { setPrice(f); f.addEventListener('change', () => setPrice(f)); });
 
   // Kartlarda imleci izleyen hafif derinlik
-  if (matchMedia('(hover: hover)').matches && !reduce.matches) document.addEventListener('pointermove', e => {
+  if (matchMedia('(hover: hover)').matches) document.addEventListener('pointermove', e => {
     const c = e.target.closest('.product__art, .item__art');
     if (!c) return;
     const b = c.getBoundingClientRect();

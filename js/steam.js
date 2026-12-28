@@ -1,7 +1,7 @@
 /* Fincanların üstündeki buhar. Yalnızca ekranda görünürken çalışır. */
 (() => {
   const all = [...document.querySelectorAll('canvas.steam')];
-  if (!all.length || (matchMedia('(prefers-reduced-motion: reduce)').matches && !(() => { try { return localStorage.getItem('hareket') === '1'; } catch { return false; } })())) return;
+  if (!all.length) return;
   const N = 128, puff = document.createElement('canvas');
   puff.width = puff.height = N;
   const g = puff.getContext('2d'), r = g.createRadialGradient(N / 2, N / 2, 0, N / 2, N / 2, N / 2);
