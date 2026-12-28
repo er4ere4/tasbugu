@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Taşbuğu</title>
+<meta name="description" content="Taşbuğu adlı uydurma salep markasının demo mağaza sitesi. Sekiz ürün (toz ve çekirdek salep, tarçın, hazır karışım, damla sakızı, bakır cezve, fincan, hediye kutusu), Blender ile hazırlanmış gerçekçi görseller, kaydırdıkça ilerleyen tek çekim film (çekirdekler düşer, taş döner, un akar, salep dökülür), sepet, sipariş, üye girişi ve iletişim sayfaları var. Koyu kahve ve krem renkli, buzlu cam panelli bir e-ticaret önizlemesi; satış yapılmaz.">
+<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/pages.css">
+<style>main[hidden]{display:none}</style></head><body class="home">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="top on-dark">
+	<a class="brand" href="#ana">Taşbuğu</a>
+	<nav class="nav" id="menu" aria-label="Ana menü"><ul class="menu"><li><a href="#magaza">Ürünler</a></li><li><a href="#tarifler">Tarifler</a></li><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="#iletisim">İletişim</a></li><li class="only-m"><a href="#giris">Giriş yap</a></li></ul></nav>
+		<a class="user-link" href="#giris">Giriş yap</a>
+	<a class="cart-link" href="#sepet" data-cart-open>Sepet <span class="cart-count" data-n="0">0</span></a>
+		<button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">Menü</span><i></i><i></i></button>
+</header>
+<main data-view="ana" data-body="home blog wp-theme-salep-demo theme-salep-demo woocommerce-no-js" id=icerik>
+<section class="hero">
+	<div class="hero__media"><div class="hero__box">
+		<picture>
+			<source media="(max-width:820px)" srcset="img/acilis-mobil.webp" width="1080" height="1920">
+			<img src="img/acilis-poster.webp" width="1920" height="1080" alt="Ahşap masada bir fincan salep, tarçın çubukları ve Taşbuğu kavanozu" fetchpriority="high">
+		</picture>
+		<canvas class="hero__seq" width="1600" height="900" aria-hidden="true"></canvas>
+		<canvas class="steam" data-x="64.5" data-y="50" data-w="22" aria-hidden="true"></canvas>	</div></div>
+	<div class="hero__text">
+		<h1>Taşta öğütülür, fincanda uyanır.</h1>
+		<p>Çekirdeğinden fincanına kadar tek bir malzeme: salep. Kaydır, nasıl yapıldığını gör.</p>
+		<a class="btn btn--glass" href="#urunler">Ürünlere git</a>
+	</div>
+	<div class="hero__veil"></div>
+</section>
+
+<section class="story" aria-label="Çekirdekten fincana">
+	<div class="film" aria-hidden="true"><div class="film__box">
+		<canvas class="film__seq"></canvas>
+		<canvas class="steam" data-x="50" data-y="50" data-w="20" aria-hidden="true"></canvas>	</div></div>
+	<div class="story__steps">
+				<article class="step">
+			<div class="step__art"><img class="art art--step-1" src="img/asama-1.webp" width="1600" height="900" alt="" decoding="async" loading="lazy"></div>
+			<h2>Çekirdek</h2>
+			<p>Her şey fındık kadar bir yumruyla başlıyor. Yıkanıyor, kaynatılıyor, ipe dizilip kurumaya bırakılıyor.</p>
+		</article>
+				<article class="step">
+			<div class="step__art"><img class="art art--step-2" src="img/asama-2.webp" width="1600" height="900" alt="" decoding="async" loading="lazy"></div>
+			<h2>Taş</h2>
+			<p>Kuruyan çekirdek taş gibi sert. Onu ancak başka bir taş, ağır ağır dönerek açabiliyor.</p>
+		</article>
+				<article class="step">
+			<div class="step__art"><img class="art art--step-3" src="img/asama-3.webp" width="1600" height="900" alt="" decoding="async" loading="lazy"></div>
+			<h2>Toz</h2>
+			<p>Geriye krem renginde, incecik bir toz kalıyor. İçine başka hiçbir şey girmiyor.</p>
+		</article>
+				<article class="step">
+			<div class="step__art"><img class="art art--step-4" src="img/asama-4.webp" width="1600" height="900" alt="" decoding="async" loading="lazy"></div>
+			<h2>Fincan</h2>
+			<p>Bir bardak süt, bir gram salep, kısık ateş. Kıvam gelene kadar karıştır, üstüne tarçın serp.</p>
+		</article>
+			</div>
+</section>
+
+<section class="shop" id="urunler">
+	<h2 class="big">Rafta ne var?</h2>
+		<div class="products">	<article class="product product--jar">
+		<a class="product__art" href="#toz-salep" aria-label="Toz salep" style="view-transition-name:p-13"><img class="art art--jar" src="img/kavanoz-toz.webp" width="1000" height="1100" alt="Toz salep" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#toz-salep">Toz salep</a></h3>
+			<p>Süte karışmaya hazır, ince çekilmiş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="14" data-price="450" ><span>25 gr</span></label>
+						<label><input type="radio" name="salep_item" value="15" data-price="850"  checked='checked'><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="16" data-price="1600" ><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="17" data-price="3800" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="18" data-price="7200" ><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="850">850 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--jar-core">
+		<a class="product__art" href="#cekirdek-salep" aria-label="Çekirdek salep" style="view-transition-name:p-19"><img class="art art--jar-core" src="img/kavanoz-cekirdek.webp" width="1000" height="1100" alt="Çekirdek salep" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#cekirdek-salep">Çekirdek salep</a></h3>
+			<p>Öğütülmemiş, kurutulmuş bütün taneler.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="20" data-price="820" ><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="21" data-price="1550"  checked='checked'><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="22" data-price="3700" ><span>250 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1550">1.550 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cinnamon">
+		<a class="product__art" href="#tarcin" aria-label="Tarçın" style="view-transition-name:p-23"><img class="art art--cinnamon" src="img/demet.webp" width="1000" height="1100" alt="Tarçın" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#tarcin">Tarçın</a></h3>
+			<p>Fincanın üstüne son dokunuş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="24" data-price="120" ><span>Toz 40 gr</span></label>
+						<label><input type="radio" name="salep_item" value="25" data-price="130"  checked='checked'><span>Çubuk 40 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="130">130 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--mix">
+		<a class="product__art" href="#hazir-karisim" aria-label="Hazır karışım" style="view-transition-name:p-53"><img class="art art--mix" src="img/kutu-karisim.webp" width="1000" height="1100" alt="Hazır karışım" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#hazir-karisim">Hazır karışım</a></h3>
+			<p>Salep, şeker ve tarçın bir arada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="54" data-price="320" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="55" data-price="590"  checked='checked'><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="590">590 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--mastic">
+		<a class="product__art" href="#damla-sakizi" aria-label="Damla sakızı" style="view-transition-name:p-56"><img class="art art--mastic" src="img/kavanoz-sakiz.webp" width="1000" height="1100" alt="Damla sakızı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#damla-sakizi">Damla sakızı</a></h3>
+			<p>Dondurmaya ve süte ince bir koku.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="57" data-price="260" ><span>10 gr</span></label>
+						<label><input type="radio" name="salep_item" value="58" data-price="490"  checked='checked'><span>20 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="490">490 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cezve">
+		<a class="product__art" href="#bakir-cezve" aria-label="Bakır cezve" style="view-transition-name:p-59"><img class="art art--cezve" src="img/cezve.webp" width="1000" height="1100" alt="Bakır cezve" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#bakir-cezve">Bakır cezve</a></h3>
+			<p>Dövme bakır, içi kalaylı, ahşap saplı.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="60" data-price="780" ><span>2 fincanlık</span></label>
+						<label><input type="radio" name="salep_item" value="61" data-price="1150"  checked='checked'><span>4 fincanlık</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1150">1.150 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cups">
+		<a class="product__art" href="#salep-fincani" aria-label="Salep fincanı" style="view-transition-name:p-62"><img class="art art--cups" src="img/fincan-ikili.webp" width="1000" height="1100" alt="Salep fincanı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#salep-fincani">Salep fincanı</a></h3>
+			<p>Benekli krem sır, geniş ağız.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="63" data-price="340" ><span>Tekli</span></label>
+						<label><input type="radio" name="salep_item" value="64" data-price="640"  checked='checked'><span>İkili</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="640">640 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--gift">
+		<a class="product__art" href="#hediye-kutusu" aria-label="Hediye kutusu" style="view-transition-name:p-65"><img class="art art--gift" src="img/hediye.webp" width="1000" height="1100" alt="Hediye kutusu" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#hediye-kutusu">Hediye kutusu</a></h3>
+			<p>Toz salep, tarçın ve fincan bir kasada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="66" data-price="2050" ><span>Tek fincanlı</span></label>
+						<label><input type="radio" name="salep_item" value="67" data-price="2350"  checked='checked'><span>İki fincanlı</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="2350">2.350 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+	</div>
+	</section>
+
+<section class="recipes">
+	<div class="recipes__head"><h2 class="big">Ocağın başına</h2><a href="#tarifler">Bütün tarifler</a></div>
+	<div class="recipes__row">	<a class="recipe" href="#klasik-salep">
+		<span class="recipe__art" style="view-transition-name:r-31"><img class="art art--cup" src="img/fincan.webp" width="1100" height="1050" alt="" decoding="async" loading="lazy"></span>
+		<h3>Klasik salep</h3>
+		<p>Bir fincan, üç malzeme, on beş dakika sabır.</p>
+	</a>
+		<a class="recipe" href="#salepli-dondurma">
+		<span class="recipe__art" style="view-transition-name:r-32"><img class="art art--ice" src="img/dondurma.webp" width="1000" height="1000" alt="" decoding="async" loading="lazy"></span>
+		<h3>Salepli dondurma</h3>
+		<p>Kaşığa direnen, uzayan kıvamın sırrı.</p>
+	</a>
+		<a class="recipe" href="#tarcinli-kurabiye">
+		<span class="recipe__art" style="view-transition-name:r-33"><img class="art art--cookie" src="img/kurabiye.webp" width="1000" height="1000" alt="" decoding="async" loading="lazy"></span>
+		<h3>Tarçınlı kurabiye</h3>
+		<p>Salebin yanına, tepsiden yeni çıkmış.</p>
+	</a>
+	</div>
+</section>
+
+<section class="quotes" aria-label="Örnek yorumlar">
+		<blockquote><p>Topaklanmadı, ilk denemede kıvamını buldu.</p><footer>Örnek yorum</footer></blockquote>
+		<blockquote><p>Dondurma gerçekten uzadı, çocuklar inanamadı.</p><footer>Örnek yorum</footer></blockquote>
+		<blockquote><p>Tarçın çubuğunu süte atınca mutfak bambaşka koktu.</p><footer>Örnek yorum</footer></blockquote>
+	</section>
+
+<section class="faq">
+	<h2 class="big">Merak edilenler</h2>
+	<div>
+			<details><summary>Toz mu almalıyım, çekirdek mi?</summary><p>Hemen içmek istiyorsan toz. Kendi öğütmek istiyorsan ve güçlü bir öğütücün varsa çekirdek.</p></details>
+			<details><summary>Hazır karışımın farkı ne?</summary><p>Şekeri ve tarçını içinde, tek yapacağın sütle pişirmek. Şekeri kendin ayarlamak istersen toz salep al.</p></details>
+			<details><summary>Bir fincana ne kadar salep gider?</summary><p>Bir bardak süte (200 ml) yaklaşık 1 gram. Daha koyu seversen biraz artır.</p></details>
+			<details><summary>Neden topaklanıyor?</summary><p>Salep sıcak süte doğrudan atılınca topaklanır. Önce şekerle karıştır, sonra soğuk sütle aç.</p></details>
+			<details><summary>Nasıl saklamalıyım?</summary><p>Kapağı kapalı, serin, kuru ve güneş görmeyen bir yerde.</p></details>
+			<details><summary>Gerçekten sipariş verebilir miyim?</summary><p>Hayır, bu bir demo. Test siparişi verebilirsin ama ödeme alınmaz ve ürün gönderilmez.</p></details>
+		</div>
+</section>
+</main>
+<main data-view="magaza" data-body="archive post-type-archive post-type-archive-product wp-theme-salep-demo theme-salep-demo woocommerce-shop woocommerce woocommerce-page woocommerce-no-js" hidden>
+	<section class="shop shop--page">
+		<h1 class="big">Ürünler</h1>
+		<div class="products">
+			<article class="product product--jar">
+		<a class="product__art" href="#toz-salep" aria-label="Toz salep" style="view-transition-name:p-13"><img class="art art--jar" src="img/kavanoz-toz.webp" width="1000" height="1100" alt="Toz salep" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#toz-salep">Toz salep</a></h3>
+			<p>Süte karışmaya hazır, ince çekilmiş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="14" data-price="450" ><span>25 gr</span></label>
+						<label><input type="radio" name="salep_item" value="15" data-price="850"  checked='checked'><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="16" data-price="1600" ><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="17" data-price="3800" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="18" data-price="7200" ><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="850">850 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--jar-core">
+		<a class="product__art" href="#cekirdek-salep" aria-label="Çekirdek salep" style="view-transition-name:p-19"><img class="art art--jar-core" src="img/kavanoz-cekirdek.webp" width="1000" height="1100" alt="Çekirdek salep" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#cekirdek-salep">Çekirdek salep</a></h3>
+			<p>Öğütülmemiş, kurutulmuş bütün taneler.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="20" data-price="820" ><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="21" data-price="1550"  checked='checked'><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="22" data-price="3700" ><span>250 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1550">1.550 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cinnamon">
+		<a class="product__art" href="#tarcin" aria-label="Tarçın" style="view-transition-name:p-23"><img class="art art--cinnamon" src="img/demet.webp" width="1000" height="1100" alt="Tarçın" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#tarcin">Tarçın</a></h3>
+			<p>Fincanın üstüne son dokunuş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="24" data-price="120" ><span>Toz 40 gr</span></label>
+						<label><input type="radio" name="salep_item" value="25" data-price="130"  checked='checked'><span>Çubuk 40 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="130">130 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--mix">
+		<a class="product__art" href="#hazir-karisim" aria-label="Hazır karışım" style="view-transition-name:p-53"><img class="art art--mix" src="img/kutu-karisim.webp" width="1000" height="1100" alt="Hazır karışım" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#hazir-karisim">Hazır karışım</a></h3>
+			<p>Salep, şeker ve tarçın bir arada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="54" data-price="320" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="55" data-price="590"  checked='checked'><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="590">590 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--mastic">
+		<a class="product__art" href="#damla-sakizi" aria-label="Damla sakızı" style="view-transition-name:p-56"><img class="art art--mastic" src="img/kavanoz-sakiz.webp" width="1000" height="1100" alt="Damla sakızı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#damla-sakizi">Damla sakızı</a></h3>
+			<p>Dondurmaya ve süte ince bir koku.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="57" data-price="260" ><span>10 gr</span></label>
+						<label><input type="radio" name="salep_item" value="58" data-price="490"  checked='checked'><span>20 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="490">490 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cezve">
+		<a class="product__art" href="#bakir-cezve" aria-label="Bakır cezve" style="view-transition-name:p-59"><img class="art art--cezve" src="img/cezve.webp" width="1000" height="1100" alt="Bakır cezve" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#bakir-cezve">Bakır cezve</a></h3>
+			<p>Dövme bakır, içi kalaylı, ahşap saplı.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="60" data-price="780" ><span>2 fincanlık</span></label>
+						<label><input type="radio" name="salep_item" value="61" data-price="1150"  checked='checked'><span>4 fincanlık</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1150">1.150 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cups">
+		<a class="product__art" href="#salep-fincani" aria-label="Salep fincanı" style="view-transition-name:p-62"><img class="art art--cups" src="img/fincan-ikili.webp" width="1000" height="1100" alt="Salep fincanı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#salep-fincani">Salep fincanı</a></h3>
+			<p>Benekli krem sır, geniş ağız.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="63" data-price="340" ><span>Tekli</span></label>
+						<label><input type="radio" name="salep_item" value="64" data-price="640"  checked='checked'><span>İkili</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="640">640 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--gift">
+		<a class="product__art" href="#hediye-kutusu" aria-label="Hediye kutusu" style="view-transition-name:p-65"><img class="art art--gift" src="img/hediye.webp" width="1000" height="1100" alt="Hediye kutusu" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#hediye-kutusu">Hediye kutusu</a></h3>
+			<p>Toz salep, tarçın ve fincan bir kasada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="66" data-price="2050" ><span>Tek fincanlı</span></label>
+						<label><input type="radio" name="salep_item" value="67" data-price="2350"  checked='checked'><span>İki fincanlı</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="2350">2.350 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+			</div>
+			</section>
+</main>
+<main data-view="toz-salep" data-body="wp-singular product-template-default single single-product postid-13 wp-theme-salep-demo theme-salep-demo woocommerce woocommerce-page woocommerce-no-js" hidden>
+	<section class="item product--jar">
+		<div class="item__art" style="view-transition-name:p-13"><img class="art art--jar" src="img/kavanoz-toz.webp" width="1000" height="1100" alt="Toz salep" decoding="async" loading="lazy"></div>
+		<div class="item__body">
+			<h1 class="big">Toz salep</h1>
+			<p class="lead">Süte karışmaya hazır, ince çekilmiş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="14" data-price="450" ><span>25 gr</span></label>
+						<label><input type="radio" name="salep_item" value="15" data-price="850"  checked='checked'><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="16" data-price="1600" ><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="17" data-price="3800" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="18" data-price="7200" ><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="850">850 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+				<div class="prose"><p>Kurutulmuş çekirdek salebin taşta ince ince öğütülmüş hâli. Soğuk sütle açıp kısık ateşte, sürekli karıştırarak pişir. Kıvamı yavaş yavaş gelir, acele etme.</p>
+</div>
+		</div>
+	</section>
+		<section class="shop"><h2 class="big">Yanına yakışır</h2><div class="products products--three">	<article class="product product--cezve">
+		<a class="product__art" href="#bakir-cezve" aria-label="Bakır cezve" style="view-transition-name:p-59"><img class="art art--cezve" src="img/cezve.webp" width="1000" height="1100" alt="Bakır cezve" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#bakir-cezve">Bakır cezve</a></h3>
+			<p>Dövme bakır, içi kalaylı, ahşap saplı.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="60" data-price="780" ><span>2 fincanlık</span></label>
+						<label><input type="radio" name="salep_item" value="61" data-price="1150"  checked='checked'><span>4 fincanlık</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1150">1.150 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cinnamon">
+		<a class="product__art" href="#tarcin" aria-label="Tarçın" style="view-transition-name:p-23"><img class="art art--cinnamon" src="img/demet.webp" width="1000" height="1100" alt="Tarçın" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#tarcin">Tarçın</a></h3>
+			<p>Fincanın üstüne son dokunuş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="24" data-price="120" ><span>Toz 40 gr</span></label>
+						<label><input type="radio" name="salep_item" value="25" data-price="130"  checked='checked'><span>Çubuk 40 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="130">130 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cups">
+		<a class="product__art" href="#salep-fincani" aria-label="Salep fincanı" style="view-transition-name:p-62"><img class="art art--cups" src="img/fincan-ikili.webp" width="1000" height="1100" alt="Salep fincanı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#salep-fincani">Salep fincanı</a></h3>
+			<p>Benekli krem sır, geniş ağız.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="63" data-price="340" ><span>Tekli</span></label>
+						<label><input type="radio" name="salep_item" value="64" data-price="640"  checked='checked'><span>İkili</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="640">640 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+	</div></section>
+	</main>
+<main data-view="cekirdek-salep" data-body="wp-singular product-template-default single single-product postid-19 wp-theme-salep-demo theme-salep-demo woocommerce woocommerce-page woocommerce-no-js" hidden>
+	<section class="item product--jar-core">
+		<div class="item__art" style="view-transition-name:p-19"><img class="art art--jar-core" src="img/kavanoz-cekirdek.webp" width="1000" height="1100" alt="Çekirdek salep" decoding="async" loading="lazy"></div>
+		<div class="item__body">
+			<h1 class="big">Çekirdek salep</h1>
+			<p class="lead">Öğütülmemiş, kurutulmuş bütün taneler.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="20" data-price="820" ><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="21" data-price="1550"  checked='checked'><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="22" data-price="3700" ><span>250 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1550">1.550 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+				<div class="prose"><p>Kendi değirmeninde taze taze çekmek isteyenler için. Taneler çok serttir; ev tipi kahve değirmeni yerine havan veya güçlü bir öğütücü kullan.</p>
+</div>
+		</div>
+	</section>
+		<section class="shop"><h2 class="big">Yanına yakışır</h2><div class="products products--three">	<article class="product product--mastic">
+		<a class="product__art" href="#damla-sakizi" aria-label="Damla sakızı" style="view-transition-name:p-56"><img class="art art--mastic" src="img/kavanoz-sakiz.webp" width="1000" height="1100" alt="Damla sakızı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#damla-sakizi">Damla sakızı</a></h3>
+			<p>Dondurmaya ve süte ince bir koku.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="57" data-price="260" ><span>10 gr</span></label>
+						<label><input type="radio" name="salep_item" value="58" data-price="490"  checked='checked'><span>20 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="490">490 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cezve">
+		<a class="product__art" href="#bakir-cezve" aria-label="Bakır cezve" style="view-transition-name:p-59"><img class="art art--cezve" src="img/cezve.webp" width="1000" height="1100" alt="Bakır cezve" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#bakir-cezve">Bakır cezve</a></h3>
+			<p>Dövme bakır, içi kalaylı, ahşap saplı.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="60" data-price="780" ><span>2 fincanlık</span></label>
+						<label><input type="radio" name="salep_item" value="61" data-price="1150"  checked='checked'><span>4 fincanlık</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1150">1.150 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cinnamon">
+		<a class="product__art" href="#tarcin" aria-label="Tarçın" style="view-transition-name:p-23"><img class="art art--cinnamon" src="img/demet.webp" width="1000" height="1100" alt="Tarçın" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#tarcin">Tarçın</a></h3>
+			<p>Fincanın üstüne son dokunuş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="24" data-price="120" ><span>Toz 40 gr</span></label>
+						<label><input type="radio" name="salep_item" value="25" data-price="130"  checked='checked'><span>Çubuk 40 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="130">130 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+	</div></section>
+	</main>
+<main data-view="tarcin" data-body="wp-singular product-template-default single single-product postid-23 wp-theme-salep-demo theme-salep-demo woocommerce woocommerce-page woocommerce-no-js" hidden>
+	<section class="item product--cinnamon">
+		<div class="item__art" style="view-transition-name:p-23"><img class="art art--cinnamon" src="img/demet.webp" width="1000" height="1100" alt="Tarçın" decoding="async" loading="lazy"></div>
+		<div class="item__body">
+			<h1 class="big">Tarçın</h1>
+			<p class="lead">Fincanın üstüne son dokunuş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="24" data-price="120" ><span>Toz 40 gr</span></label>
+						<label><input type="radio" name="salep_item" value="25" data-price="130"  checked='checked'><span>Çubuk 40 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="130">130 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+				<div class="prose"><p>Toz olarak fincanın üstüne serp, çubuk olarak süt ısınırken tencereye at. İkisi de salebin yanına yakışır.</p>
+</div>
+		</div>
+	</section>
+		<section class="shop"><h2 class="big">Yanına yakışır</h2><div class="products products--three">	<article class="product product--jar">
+		<a class="product__art" href="#toz-salep" aria-label="Toz salep" style="view-transition-name:p-13"><img class="art art--jar" src="img/kavanoz-toz.webp" width="1000" height="1100" alt="Toz salep" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#toz-salep">Toz salep</a></h3>
+			<p>Süte karışmaya hazır, ince çekilmiş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="14" data-price="450" ><span>25 gr</span></label>
+						<label><input type="radio" name="salep_item" value="15" data-price="850"  checked='checked'><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="16" data-price="1600" ><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="17" data-price="3800" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="18" data-price="7200" ><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="850">850 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--mix">
+		<a class="product__art" href="#hazir-karisim" aria-label="Hazır karışım" style="view-transition-name:p-53"><img class="art art--mix" src="img/kutu-karisim.webp" width="1000" height="1100" alt="Hazır karışım" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#hazir-karisim">Hazır karışım</a></h3>
+			<p>Salep, şeker ve tarçın bir arada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="54" data-price="320" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="55" data-price="590"  checked='checked'><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="590">590 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cups">
+		<a class="product__art" href="#salep-fincani" aria-label="Salep fincanı" style="view-transition-name:p-62"><img class="art art--cups" src="img/fincan-ikili.webp" width="1000" height="1100" alt="Salep fincanı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#salep-fincani">Salep fincanı</a></h3>
+			<p>Benekli krem sır, geniş ağız.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="63" data-price="340" ><span>Tekli</span></label>
+						<label><input type="radio" name="salep_item" value="64" data-price="640"  checked='checked'><span>İkili</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="640">640 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+	</div></section>
+	</main>
+<main data-view="hazir-karisim" data-body="wp-singular product-template-default single single-product postid-53 wp-theme-salep-demo theme-salep-demo woocommerce woocommerce-page woocommerce-no-js" hidden>
+	<section class="item product--mix">
+		<div class="item__art" style="view-transition-name:p-53"><img class="art art--mix" src="img/kutu-karisim.webp" width="1000" height="1100" alt="Hazır karışım" decoding="async" loading="lazy"></div>
+		<div class="item__body">
+			<h1 class="big">Hazır karışım</h1>
+			<p class="lead">Salep, şeker ve tarçın bir arada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="54" data-price="320" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="55" data-price="590"  checked='checked'><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="590">590 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+				<div class="prose"><p>Ölçüyle uğraşmak istemeyenler için. İki yemek kaşığını bir bardak soğuk sütle aç, kısık ateşte koyulaşana kadar karıştır. Şekeri içinde.</p>
+</div>
+		</div>
+	</section>
+		<section class="shop"><h2 class="big">Yanına yakışır</h2><div class="products products--three">	<article class="product product--cups">
+		<a class="product__art" href="#salep-fincani" aria-label="Salep fincanı" style="view-transition-name:p-62"><img class="art art--cups" src="img/fincan-ikili.webp" width="1000" height="1100" alt="Salep fincanı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#salep-fincani">Salep fincanı</a></h3>
+			<p>Benekli krem sır, geniş ağız.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="63" data-price="340" ><span>Tekli</span></label>
+						<label><input type="radio" name="salep_item" value="64" data-price="640"  checked='checked'><span>İkili</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="640">640 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cezve">
+		<a class="product__art" href="#bakir-cezve" aria-label="Bakır cezve" style="view-transition-name:p-59"><img class="art art--cezve" src="img/cezve.webp" width="1000" height="1100" alt="Bakır cezve" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#bakir-cezve">Bakır cezve</a></h3>
+			<p>Dövme bakır, içi kalaylı, ahşap saplı.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="60" data-price="780" ><span>2 fincanlık</span></label>
+						<label><input type="radio" name="salep_item" value="61" data-price="1150"  checked='checked'><span>4 fincanlık</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1150">1.150 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cinnamon">
+		<a class="product__art" href="#tarcin" aria-label="Tarçın" style="view-transition-name:p-23"><img class="art art--cinnamon" src="img/demet.webp" width="1000" height="1100" alt="Tarçın" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#tarcin">Tarçın</a></h3>
+			<p>Fincanın üstüne son dokunuş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="24" data-price="120" ><span>Toz 40 gr</span></label>
+						<label><input type="radio" name="salep_item" value="25" data-price="130"  checked='checked'><span>Çubuk 40 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="130">130 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+	</div></section>
+	</main>
+<main data-view="damla-sakizi" data-body="wp-singular product-template-default single single-product postid-56 wp-theme-salep-demo theme-salep-demo woocommerce woocommerce-page woocommerce-no-js" hidden>
+	<section class="item product--mastic">
+		<div class="item__art" style="view-transition-name:p-56"><img class="art art--mastic" src="img/kavanoz-sakiz.webp" width="1000" height="1100" alt="Damla sakızı" decoding="async" loading="lazy"></div>
+		<div class="item__body">
+			<h1 class="big">Damla sakızı</h1>
+			<p class="lead">Dondurmaya ve süte ince bir koku.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="57" data-price="260" ><span>10 gr</span></label>
+						<label><input type="radio" name="salep_item" value="58" data-price="490"  checked='checked'><span>20 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="490">490 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+				<div class="prose"><p>Taneleri bir tutam şekerle havanda döv, süte öyle ekle. Çok az yeter: bir litre süte iki üç küçük damla.</p>
+</div>
+		</div>
+	</section>
+		<section class="shop"><h2 class="big">Yanına yakışır</h2><div class="products products--three">	<article class="product product--jar">
+		<a class="product__art" href="#toz-salep" aria-label="Toz salep" style="view-transition-name:p-13"><img class="art art--jar" src="img/kavanoz-toz.webp" width="1000" height="1100" alt="Toz salep" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#toz-salep">Toz salep</a></h3>
+			<p>Süte karışmaya hazır, ince çekilmiş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="14" data-price="450" ><span>25 gr</span></label>
+						<label><input type="radio" name="salep_item" value="15" data-price="850"  checked='checked'><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="16" data-price="1600" ><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="17" data-price="3800" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="18" data-price="7200" ><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="850">850 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--jar-core">
+		<a class="product__art" href="#cekirdek-salep" aria-label="Çekirdek salep" style="view-transition-name:p-19"><img class="art art--jar-core" src="img/kavanoz-cekirdek.webp" width="1000" height="1100" alt="Çekirdek salep" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#cekirdek-salep">Çekirdek salep</a></h3>
+			<p>Öğütülmemiş, kurutulmuş bütün taneler.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="20" data-price="820" ><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="21" data-price="1550"  checked='checked'><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="22" data-price="3700" ><span>250 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1550">1.550 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--cezve">
+		<a class="product__art" href="#bakir-cezve" aria-label="Bakır cezve" style="view-transition-name:p-59"><img class="art art--cezve" src="img/cezve.webp" width="1000" height="1100" alt="Bakır cezve" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#bakir-cezve">Bakır cezve</a></h3>
+			<p>Dövme bakır, içi kalaylı, ahşap saplı.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="60" data-price="780" ><span>2 fincanlık</span></label>
+						<label><input type="radio" name="salep_item" value="61" data-price="1150"  checked='checked'><span>4 fincanlık</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1150">1.150 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+	</div></section>
+	</main>
+<main data-view="bakir-cezve" data-body="wp-singular product-template-default single single-product postid-59 wp-theme-salep-demo theme-salep-demo woocommerce woocommerce-page woocommerce-no-js" hidden>
+	<section class="item product--cezve">
+		<div class="item__art" style="view-transition-name:p-59"><img class="art art--cezve" src="img/cezve.webp" width="1000" height="1100" alt="Bakır cezve" decoding="async" loading="lazy"></div>
+		<div class="item__body">
+			<h1 class="big">Bakır cezve</h1>
+			<p class="lead">Dövme bakır, içi kalaylı, ahşap saplı.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="60" data-price="780" ><span>2 fincanlık</span></label>
+						<label><input type="radio" name="salep_item" value="61" data-price="1150"  checked='checked'><span>4 fincanlık</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1150">1.150 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+				<div class="prose"><p>Isıyı eşit dağıttığı için salebin dibi kolay tutmaz. Kısık ateşte kullan, elde yıka ve kurula. Bulaşık makinesine koyma.</p>
+</div>
+		</div>
+	</section>
+		<section class="shop"><h2 class="big">Yanına yakışır</h2><div class="products products--three">	<article class="product product--cups">
+		<a class="product__art" href="#salep-fincani" aria-label="Salep fincanı" style="view-transition-name:p-62"><img class="art art--cups" src="img/fincan-ikili.webp" width="1000" height="1100" alt="Salep fincanı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#salep-fincani">Salep fincanı</a></h3>
+			<p>Benekli krem sır, geniş ağız.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="63" data-price="340" ><span>Tekli</span></label>
+						<label><input type="radio" name="salep_item" value="64" data-price="640"  checked='checked'><span>İkili</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="640">640 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--jar">
+		<a class="product__art" href="#toz-salep" aria-label="Toz salep" style="view-transition-name:p-13"><img class="art art--jar" src="img/kavanoz-toz.webp" width="1000" height="1100" alt="Toz salep" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#toz-salep">Toz salep</a></h3>
+			<p>Süte karışmaya hazır, ince çekilmiş.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="14" data-price="450" ><span>25 gr</span></label>
+						<label><input type="radio" name="salep_item" value="15" data-price="850"  checked='checked'><span>50 gr</span></label>
+						<label><input type="radio" name="salep_item" value="16" data-price="1600" ><span>100 gr</span></label>
+						<label><input type="radio" name="salep_item" value="17" data-price="3800" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="18" data-price="7200" ><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="850">850 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--mix">
+		<a class="product__art" href="#hazir-karisim" aria-label="Hazır karışım" style="view-transition-name:p-53"><img class="art art--mix" src="img/kutu-karisim.webp" width="1000" height="1100" alt="Hazır karışım" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#hazir-karisim">Hazır karışım</a></h3>
+			<p>Salep, şeker ve tarçın bir arada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="54" data-price="320" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="55" data-price="590"  checked='checked'><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="590">590 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+	</div></section>
+	</main>
+<main data-view="salep-fincani" data-body="wp-singular product-template-default single single-product postid-62 wp-theme-salep-demo theme-salep-demo woocommerce woocommerce-page woocommerce-no-js" hidden>
+	<section class="item product--cups">
+		<div class="item__art" style="view-transition-name:p-62"><img class="art art--cups" src="img/fincan-ikili.webp" width="1000" height="1100" alt="Salep fincanı" decoding="async" loading="lazy"></div>
+		<div class="item__body">
+			<h1 class="big">Salep fincanı</h1>
+			<p class="lead">Benekli krem sır, geniş ağız.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="63" data-price="340" ><span>Tekli</span></label>
+						<label><input type="radio" name="salep_item" value="64" data-price="640"  checked='checked'><span>İkili</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="640">640 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+				<div class="prose"><p>Geniş ağzı tarçına yer bırakır, kalın gövdesi salebi sıcak tutar. Her fincan tabağıyla gelir.</p>
+</div>
+		</div>
+	</section>
+		<section class="shop"><h2 class="big">Yanına yakışır</h2><div class="products products--three">	<article class="product product--cezve">
+		<a class="product__art" href="#bakir-cezve" aria-label="Bakır cezve" style="view-transition-name:p-59"><img class="art art--cezve" src="img/cezve.webp" width="1000" height="1100" alt="Bakır cezve" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#bakir-cezve">Bakır cezve</a></h3>
+			<p>Dövme bakır, içi kalaylı, ahşap saplı.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="60" data-price="780" ><span>2 fincanlık</span></label>
+						<label><input type="radio" name="salep_item" value="61" data-price="1150"  checked='checked'><span>4 fincanlık</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1150">1.150 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--mix">
+		<a class="product__art" href="#hazir-karisim" aria-label="Hazır karışım" style="view-transition-name:p-53"><img class="art art--mix" src="img/kutu-karisim.webp" width="1000" height="1100" alt="Hazır karışım" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#hazir-karisim">Hazır karışım</a></h3>
+			<p>Salep, şeker ve tarçın bir arada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="54" data-price="320" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="55" data-price="590"  checked='checked'><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="590">590 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--gift">
+		<a class="product__art" href="#hediye-kutusu" aria-label="Hediye kutusu" style="view-transition-name:p-65"><img class="art art--gift" src="img/hediye.webp" width="1000" height="1100" alt="Hediye kutusu" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#hediye-kutusu">Hediye kutusu</a></h3>
+			<p>Toz salep, tarçın ve fincan bir kasada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="66" data-price="2050" ><span>Tek fincanlı</span></label>
+						<label><input type="radio" name="salep_item" value="67" data-price="2350"  checked='checked'><span>İki fincanlı</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="2350">2.350 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+	</div></section>
+	</main>
+<main data-view="hediye-kutusu" data-body="wp-singular product-template-default single single-product postid-65 wp-theme-salep-demo theme-salep-demo woocommerce woocommerce-page woocommerce-no-js" hidden>
+	<section class="item product--gift">
+		<div class="item__art" style="view-transition-name:p-65"><img class="art art--gift" src="img/hediye.webp" width="1000" height="1100" alt="Hediye kutusu" decoding="async" loading="lazy"></div>
+		<div class="item__body">
+			<h1 class="big">Hediye kutusu</h1>
+			<p class="lead">Toz salep, tarçın ve fincan bir kasada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="66" data-price="2050" ><span>Tek fincanlı</span></label>
+						<label><input type="radio" name="salep_item" value="67" data-price="2350"  checked='checked'><span>İki fincanlı</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="2350">2.350 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+				<div class="prose"><p>Tahta kasanın içinde 100 gr toz salep, çubuk tarçın ve salep fincanı var. İki fincanlı seçenekte ikinci fincan da eklenir.</p>
+</div>
+		</div>
+	</section>
+		<section class="shop"><h2 class="big">Yanına yakışır</h2><div class="products products--three">	<article class="product product--cezve">
+		<a class="product__art" href="#bakir-cezve" aria-label="Bakır cezve" style="view-transition-name:p-59"><img class="art art--cezve" src="img/cezve.webp" width="1000" height="1100" alt="Bakır cezve" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#bakir-cezve">Bakır cezve</a></h3>
+			<p>Dövme bakır, içi kalaylı, ahşap saplı.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="60" data-price="780" ><span>2 fincanlık</span></label>
+						<label><input type="radio" name="salep_item" value="61" data-price="1150"  checked='checked'><span>4 fincanlık</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="1150">1.150 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--mastic">
+		<a class="product__art" href="#damla-sakizi" aria-label="Damla sakızı" style="view-transition-name:p-56"><img class="art art--mastic" src="img/kavanoz-sakiz.webp" width="1000" height="1100" alt="Damla sakızı" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#damla-sakizi">Damla sakızı</a></h3>
+			<p>Dondurmaya ve süte ince bir koku.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="57" data-price="260" ><span>10 gr</span></label>
+						<label><input type="radio" name="salep_item" value="58" data-price="490"  checked='checked'><span>20 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="490">490 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+		<article class="product product--mix">
+		<a class="product__art" href="#hazir-karisim" aria-label="Hazır karışım" style="view-transition-name:p-53"><img class="art art--mix" src="img/kutu-karisim.webp" width="1000" height="1100" alt="Hazır karışım" decoding="async" loading="lazy"></a>
+		<div class="product__body">
+			<h3><a href="#hazir-karisim">Hazır karışım</a></h3>
+			<p>Salep, şeker ve tarçın bir arada.</p>
+				<form class="buy" method="post" action="#sepet">
+				<fieldset class="pills"><legend class="sr">Seçenek</legend>
+						<label><input type="radio" name="salep_item" value="54" data-price="320" ><span>250 gr</span></label>
+						<label><input type="radio" name="salep_item" value="55" data-price="590"  checked='checked'><span>500 gr</span></label>
+					</fieldset>
+				<div class="buy__row">
+			<output class="price" data-value="590">590 ₺</output>
+			<button class="btn" type="submit">Sepete ekle</button>
+		</div>
+	</form>
+			</div>
+	</article>
+	</div></section>
+	</main>
+<main data-view="tarifler" data-body="archive category category-tarifler category-16 wp-theme-salep-demo theme-salep-demo woocommerce-no-js" hidden>
+<section class="recipes recipes--page">
+	<h1 class="big">Tarifler</h1>
+		<div class="recipes__row">
+			<a class="recipe" href="#klasik-salep">
+		<span class="recipe__art" style="view-transition-name:r-31"><img class="art art--cup" src="img/fincan.webp" width="1100" height="1050" alt="" decoding="async" loading="lazy"></span>
+		<h3>Klasik salep</h3>
+		<p>Bir fincan, üç malzeme, on beş dakika sabır.</p>
+	</a>
+		<a class="recipe" href="#salepli-dondurma">
+		<span class="recipe__art" style="view-transition-name:r-32"><img class="art art--ice" src="img/dondurma.webp" width="1000" height="1000" alt="" decoding="async" loading="lazy"></span>
+		<h3>Salepli dondurma</h3>
+		<p>Kaşığa direnen, uzayan kıvamın sırrı.</p>
+	</a>
+		<a class="recipe" href="#tarcinli-kurabiye">
+		<span class="recipe__art" style="view-transition-name:r-33"><img class="art art--cookie" src="img/kurabiye.webp" width="1000" height="1000" alt="" decoding="async" loading="lazy"></span>
+		<h3>Tarçınlı kurabiye</h3>
+		<p>Salebin yanına, tepsiden yeni çıkmış.</p>
+	</a>
+		</div>
+		</section>
+</main>
+<main data-view="klasik-salep" data-body="wp-singular post-template-default single single-post postid-31 single-format-standard wp-theme-salep-demo theme-salep-demo woocommerce-no-js" hidden>
+<article class="howto">
+	<div class="howto__art recipe__art" style="view-transition-name:r-31"><img class="art art--cup" src="img/fincan.webp" width="1100" height="1050" alt="" decoding="async" loading="lazy"></div>
+	<div class="howto__body"><h1 class="big">Klasik salep</h1><p class="lead">Bir fincan, üç malzeme, on beş dakika sabır.</p><div class="prose"><h2>Malzemeler</h2>
+<ul>
+<li>1 su bardağı süt (200 ml)</li>
+<li>1 gram toz salep</li>
+<li>1 yemek kaşığı şeker</li>
+<li>Üstüne tarçın</li>
+</ul>
+<h2>Yapılışı</h2>
+<ol>
+<li>Salebi şekerle kuru kuru karıştır. Topaklanmayı bu adım önler.</li>
+<li>Karışımı soğuk süte azar azar ekleyerek çırp.</li>
+<li>Kısık ateşte, hiç bırakmadan karıştırarak koyulaşana kadar pişir.</li>
+<li>Fincana al, tarçını serp, sıcakken iç.</li>
+</ol>
+</div><p><a class="btn" href="#magaza">Malzemeleri gör</a></p></div>
+</article>
+</main>
+<main data-view="salepli-dondurma" data-body="wp-singular post-template-default single single-post postid-32 single-format-standard wp-theme-salep-demo theme-salep-demo woocommerce-no-js" hidden>
+<article class="howto">
+	<div class="howto__art recipe__art" style="view-transition-name:r-32"><img class="art art--ice" src="img/dondurma.webp" width="1000" height="1000" alt="" decoding="async" loading="lazy"></div>
+	<div class="howto__body"><h1 class="big">Salepli dondurma</h1><p class="lead">Kaşığa direnen, uzayan kıvamın sırrı.</p><div class="prose"><h2>Malzemeler</h2>
+<ul>
+<li>1 litre tam yağlı süt</li>
+<li>6 gram toz salep</li>
+<li>200 gram şeker</li>
+</ul>
+<h2>Yapılışı</h2>
+<ol>
+<li>Şeker ile salebi karıştır.</li>
+<li>Ilık süte yavaşça ekleyip 20 dakika kısık ateşte pişir.</li>
+<li>Soğut, dondurucuya koy.</li>
+<li>Her 45 dakikada bir çıkarıp kuvvetlice yoğur. Uzayan kıvam yoğurdukça gelir.</li>
+</ol>
+</div><p><a class="btn" href="#magaza">Malzemeleri gör</a></p></div>
+</article>
+</main>
+<main data-view="tarcinli-kurabiye" data-body="wp-singular post-template-default single single-post postid-33 single-format-standard wp-theme-salep-demo theme-salep-demo woocommerce-no-js" hidden>
+<article class="howto">
+	<div class="howto__art recipe__art" style="view-transition-name:r-33"><img class="art art--cookie" src="img/kurabiye.webp" width="1000" height="1000" alt="" decoding="async" loading="lazy"></div>
+	<div class="howto__body"><h1 class="big">Tarçınlı kurabiye</h1><p class="lead">Salebin yanına, tepsiden yeni çıkmış.</p><div class="prose"><h2>Malzemeler</h2>
+<ul>
+<li>125 gram tereyağı</li>
+<li>100 gram şeker</li>
+<li>1 yumurta</li>
+<li>250 gram un</li>
+<li>2 çay kaşığı tarçın</li>
+</ul>
+<h2>Yapılışı</h2>
+<ol>
+<li>Tereyağı ile şekeri krema kıvamına gelene kadar çırp, yumurtayı ekle.</li>
+<li>Un ve tarçını ekleyip yoğur, yarım saat dinlendir.</li>
+<li>Yuvarlayıp hafifçe bastır, 175 derecede 12 dakika pişir.</li>
+</ol>
+</div><p><a class="btn" href="#magaza">Malzemeleri gör</a></p></div>
+</article>
+</main>
+<main data-view="hakkimizda" data-body="wp-singular page-template-default page page-id-38 wp-theme-salep-demo theme-salep-demo woocommerce-no-js" hidden>
+<section class="about-hero"><img src="img/sahne-degirmen.webp" width="1920" height="1080" alt="Ahşap masada taş değirmen, salep çekirdekleri ve toz salep"><h1>Hakkımızda</h1></section>
+<section class="about"><p class="about__lead">Bir çekirdek, bir taş, bir fincan. Bütün hikâye bu kadar.</p><div class="prose"><p>Taşbuğu, bir ödev için tasarlanmış uydurma bir salep markası. Buradaki ürünler, fiyatlar ve yorumlar örnektir.</p>
+<h2>Neden salep?</h2>
+<p>Çünkü iyi bir hikâyesi var. Sert, küçük bir çekirdek taşın altında toza, sütün içinde de koyu ve sıcak bir içeceğe dönüşüyor.</p>
+<h2>Görseller nasıl yapıldı?</h2>
+<p>Kavanoz, fincan, değirmen ve diğer her şey Blender ile üç boyutlu modellendi, gerçek ışık hesabıyla görüntüye çevrildi. Sitede hiç fotoğraf yok.</p>
+</div></section>
+<section class="trio">
+		<figure><img class="art art--tubers" src="img/dizi.webp" width="1000" height="1150" alt="" decoding="async" loading="lazy"><figcaption class="glass"><strong>İpte kurur</strong>Çekirdekler acele etmeden, havada kurur.</figcaption></figure>
+		<figure><img class="art art--mill" src="img/degirmen-00.webp" width="900" height="860" alt="" decoding="async" loading="lazy"><figcaption class="glass"><strong>Taşta açılır</strong>Ağır taş yavaş döner, toz ısınmaz.</figcaption></figure>
+		<figure><img class="art art--cup" src="img/fincan.webp" width="1100" height="1050" alt="" decoding="async" loading="lazy"><figcaption class="glass"><strong>Fincanda biter</strong>Süt, kısık ateş ve biraz sabır.</figcaption></figure>
+	</section>
+<section class="about-cta"><h2 class="big">Rafa bakalım mı?</h2><a class="btn" href="#magaza">Ürünleri gör</a></section>
+</main>
+<main data-view="iletisim" data-body="wp-singular page-template-default page page-id-39 wp-theme-salep-demo theme-salep-demo woocommerce-no-js" hidden>
+<section class="split">
+	<div class="split__img"><div class="split__box"><img src="img/sahne-fincan.webp" width="1400" height="1600" alt="Üstü tarçınlı bir fincan salep"><canvas class="steam" data-x="50" data-y="47" data-w="40" aria-hidden="true"></canvas></div>
+		<dl class="glass details"><div><dt>Adres</dt><dd>Örnek Mahallesi, Değirmen Sokak No: 1</dd></div><div><dt>E-posta</dt><dd>merhaba@example.com</dd></div><div><dt>Saatler</dt><dd>Hafta içi 09.00 - 18.00</dd></div></dl>
+	</div>
+	<div class="split__body">
+		<h1 class="big">İletişim</h1>
+		<div class="prose"><p>Bir sorun, bir tarifin ya da bir önerin varsa yaz. Bu bir demo olduğu için adres ve e-posta örnektir.</p>
+</div>
+							<form class="form" method="post">
+						<p><label for="ad">Adın</label><input type="text" id="ad" name="ad" required maxlength="80" autocomplete="name"></p>
+			<p><label for="eposta">E-postan</label><input type="email" id="eposta" name="eposta" required autocomplete="email"></p>
+			<p><label for="mesaj">Mesajın</label><textarea id="mesaj" name="mesaj" rows="5" required maxlength="5000"></textarea></p>
+			<p class="sr" aria-hidden="true"><label>Boş bırak <input name="web" tabindex="-1" autocomplete="off"></label></p>
+			<button class="btn" name="salep_mesaj" value="1">Gönder</button>
+		</form>
+			</div>
+</section>
+</main>
+<main data-view="giris" data-body="wp-singular page-template-default page page-id-8 wp-theme-salep-demo theme-salep-demo woocommerce-account woocommerce-page woocommerce-no-js" hidden>
+	<section class="split split--login">
+		<div class="split__img"><div class="split__box"><img src="img/sahne-raf.webp" width="1400" height="1600" alt="Ahşap rafta iki Taşbuğu kavanozu ve tarçın demeti"></div></div>
+		<div class="split__body"><div class="woocommerce"><div class="woocommerce-notices-wrapper"></div><div class="auth" id="customer_login" data-open="giris">
+		<div class="auth__tabs" role="tablist" aria-label="Hesap"><button type="button" role="tab" id="t-giris" aria-controls="giris">Giriş yap</button><button type="button" role="tab" id="t-kayit" aria-controls="kayit">Üye ol</button><i></i></div>
+		<section id="giris" aria-label="Giriş yap">
+		<h1>Tekrar hoş geldin</h1>
+		<form class="form woocommerce-form-login login" method="post">
+						<p><label for="username">E-posta</label><input type="text" name="username" id="username" autocomplete="username" required value=""></p>
+			<p><label for="password">Şifre</label><input type="password" name="password" id="password" autocomplete="current-password" required></p>
+						<p class="auth__row"><label><input name="rememberme" type="checkbox" value="forever"> Beni hatırla</label><a href="#giris">Şifremi unuttum</a></p>
+						<button type="submit" class="btn" name="login" value="1">Giriş yap</button>
+					</form>
+	</section>
+		<section id="kayit" aria-label="Üye ol">
+		<h2>Yeni hesap aç</h2>
+		<form method="post" class="form woocommerce-form-register register" >
+						<p><label for="reg_email">E-posta</label><input type="email" name="email" id="reg_email" autocomplete="email" required value=""></p>
+			<p><label for="reg_password">Şifre</label><input type="password" name="password" id="reg_password" autocomplete="new-password" required minlength="8" aria-describedby="sifre-not"><small id="sifre-not">En az 8 karakter. Demo olduğu için başka yerde kullandığın bir şifreyi yazma.</small></p>
+			<wc-order-attribution-inputs></wc-order-attribution-inputs>						<button type="submit" class="btn" name="register" value="1">Üye ol</button>
+					</form>
+	</section>
+	</div>
+</div>
+</div>
+	</section>
+</main>
+<main data-view="sepet" data-body="wp-singular page-template-default page page-id-6 wp-theme-salep-demo theme-salep-demo woocommerce-cart woocommerce-page woocommerce-no-js" hidden>
+	<article class="sheet"><h1 class="big">Sepet</h1><div class="prose"><div class="woocommerce"><div class="woocommerce-notices-wrapper"></div>
+<form class="woocommerce-cart-form" action="#sepet" method="post">
+	
+	<table class="shop_table shop_table_responsive cart woocommerce-cart-form__contents" cellspacing="0">
+		<thead>
+			<tr>
+				<th scope="col" class="product-remove"><span class="screen-reader-text">Ürünü çıkar</span></th>
+				<th scope="col" class="product-thumbnail"><span class="screen-reader-text">Thumbnail image</span></th>
+				<th scope="col" class="product-name">Ürün</th>
+				<th scope="col" class="product-price">Fiyat</th>
+				<th scope="col" class="product-quantity">Adet</th>
+				<th scope="col" class="product-subtotal">Ara toplam</th>
+			</tr>
+		</thead>
+		<tbody>
+			
+								<tr class="woocommerce-cart-form__cart-item cart_item">
+
+						<td class="product-remove">
+							<a role="button" href="#giris" class="remove" rel="nofollow" aria-label="Toz salep - 25 gr ürününü sepetten çıkar" data-product_id="13" data-product_sku="TB-TOZ">&times;</a>						</td>
+
+						<td class="product-thumbnail">
+						<a href="#giris"><img class="art art--jar" src="img/kavanoz-toz.webp" width="1000" height="1100" alt="Toz salep" decoding="async" loading="lazy"></a>						</td>
+
+						<td role="rowheader" class="product-name" data-title="Ürün">
+						<a href="#giris">Toz salep - 25 gr</a>						</td>
+
+						<td class="product-price" data-title="Fiyat">
+							<span class="woocommerce-Price-amount amount"><bdi>450&nbsp;<span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&#8378;</span></bdi></span>						</td>
+
+						<td class="product-quantity" data-title="Adet">
+						<div class="quantity">
+	<button type="button" class="qty-btn" data-qty-step="-1" aria-label="Azalt">−</button>	<label class="screen-reader-text" for="quantity_6b325890560e4">Toz salep - 25 gr quantity</label>
+	<input
+		type="number"
+				id="quantity_6b325890560e4"
+		class="input-text qty text"
+		name="cart[091a2c76e5a86c4e7587efee8b17a878][qty]"
+		value="1"
+				min="0"
+							step="1"
+			placeholder=""
+			inputmode="numeric"
+			autocomplete="off"
+			/>
+	<button type="button" class="qty-btn" data-qty-step="1" aria-label="Artır">+</button></div>
+						</td>
+
+						<td class="product-subtotal" data-title="Ara toplam">
+							<span class="woocommerce-Price-amount amount"><bdi>450&nbsp;<span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&#8378;</span></bdi></span>						</td>
+					</tr>
+					
+			
+			<tr>
+				<td colspan="6" class="actions">
+
+					
+					<button type="submit" class="button" name="update_cart" value="Sepeti güncelle">Sepeti güncelle</button>
+
+					
+									</td>
+			</tr>
+
+					</tbody>
+	</table>
+	</form>
+
+
+<div class="cart-collaterals">
+	<div class="cart_totals ">
+
+	
+	<h2>Sepet toplamı</h2>
+
+	<table cellspacing="0" class="shop_table shop_table_responsive">
+
+		<tr class="cart-subtotal">
+			<th>Ara toplam</th>
+			<td data-title="Ara toplam"><span class="woocommerce-Price-amount amount"><bdi>450&nbsp;<span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&#8378;</span></bdi></span></td>
+		</tr>
+
+		
+		
+		
+		
+		
+		<tr class="order-total">
+			<th>Toplam</th>
+			<td data-title="Toplam"><strong><span class="woocommerce-Price-amount amount"><bdi>450&nbsp;<span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&#8378;</span></bdi></span></strong> </td>
+		</tr>
+
+		
+	</table>
+
+	<div class="wc-proceed-to-checkout">
+		
+<a href="#siparis" class="checkout-button button alt wc-forward">
+	Siparişi tamamla</a>
+	</div>
+
+	
+</div>
+</div>
+
+</div>
+</div></article>
+	</main>
+<main data-view="siparis" data-body="wp-singular page-template-default page page-id-7 wp-theme-salep-demo theme-salep-demo woocommerce-checkout woocommerce-page woocommerce-no-js" hidden>
+	<article class="sheet"><h1 class="big">Sipariş</h1><div class="prose"><div class="woocommerce"><div class="woocommerce-notices-wrapper"></div><p class="demo-note">Demo sipariş formu. Gerçek bilgilerini yazmana gerek yok, uydurma bilgiler yeterli.</p><div class="woocommerce-notices-wrapper"></div>
+<form name="checkout" method="post" class="checkout woocommerce-checkout" action="#siparis" enctype="multipart/form-data" aria-label="Siparişi tamamla">
+
+	
+		
+		<div class="col2-set" id="customer_details">
+			<div class="col-1">
+				<wc-order-attribution-inputs></wc-order-attribution-inputs><div class="woocommerce-billing-fields">
+	
+		<h3>Bilgilerin</h3>
+
+	
+	
+	<div class="woocommerce-billing-fields__field-wrapper">
+		<p class="form-row form-row-first validate-required" id="billing_first_name_field" data-priority="10"><label for="billing_first_name" class="required_field">Ad&nbsp;<span class="required" aria-hidden="true">*</span></label><span class="woocommerce-input-wrapper"><input type="text" class="input-text " name="billing_first_name" id="billing_first_name" placeholder=""  value="" aria-required="true" autocomplete="section-billing billing given-name" /></span></p><p class="form-row form-row-last validate-required" id="billing_last_name_field" data-priority="20"><label for="billing_last_name" class="required_field">Soyad&nbsp;<span class="required" aria-hidden="true">*</span></label><span class="woocommerce-input-wrapper"><input type="text" class="input-text " name="billing_last_name" id="billing_last_name" placeholder=""  value="" aria-required="true" autocomplete="section-billing billing family-name" /></span></p><p class="form-row form-row-wide address-field update_totals_on_change validate-required" id="billing_country_field" data-priority="40"><label for="billing_country" class="required_field">Ülke&nbsp;<span class="required" aria-hidden="true">*</span></label><span class="woocommerce-input-wrapper"><select name="billing_country" id="billing_country" aria-required="true" autocomplete="section-billing billing country" class="country_to_state country_to_state--single "><option value="TR" selected>Türkiye</option></select></span></p><p class="form-row form-row-wide address-field validate-required" id="billing_city_field" data-priority="70"><label for="billing_city" class="required_field">Şehir&nbsp;<span class="required" aria-hidden="true">*</span></label><span class="woocommerce-input-wrapper"><input type="text" class="input-text " name="billing_city" id="billing_city" placeholder=""  value="" aria-required="true" autocomplete="section-billing billing address-level2" /></span></p><p class="form-row form-row-wide validate-required validate-email" id="billing_email_field" data-priority="110"><label for="billing_email" class="required_field">E-posta&nbsp;<span class="required" aria-hidden="true">*</span></label><span class="woocommerce-input-wrapper"><input type="email" class="input-text " name="billing_email" id="billing_email" placeholder=""  value="" aria-required="true" autocomplete="section-billing billing email" /></span></p>	</div>
+
+	<wc-order-attribution-inputs></wc-order-attribution-inputs></div>
+
+			</div>
+
+			<div class="col-2">
+				<wc-order-attribution-inputs></wc-order-attribution-inputs><div class="woocommerce-shipping-fields">
+	</div>
+<div class="woocommerce-additional-fields">
+	
+	
+	
+	<wc-order-attribution-inputs></wc-order-attribution-inputs></div>
+			</div>
+		</div>
+
+		<wc-order-attribution-inputs></wc-order-attribution-inputs>
+		
+		
+	<h3 id="order_review_heading">Siparişin</h3>
+	
+	
+	<div id="order_review" class="woocommerce-checkout-review-order">
+		<table class="shop_table woocommerce-checkout-review-order-table">
+	<thead>
+		<tr>
+			<th class="product-name">Ürün</th>
+			<th class="product-total">Ara toplam</th>
+		</tr>
+	</thead>
+	<tbody>
+						<tr class="cart_item">
+					<td class="product-name">
+												Toz salep - 25 gr&nbsp;						 <strong class="product-quantity">&times;&nbsp;1</strong>																	</td>
+					<td class="product-total">
+						<span class="woocommerce-Price-amount amount"><bdi>450&nbsp;<span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&#8378;</span></bdi></span>					</td>
+				</tr>
+					</tbody>
+	<tfoot>
+
+		<tr class="cart-subtotal">
+			<th>Ara toplam</th>
+			<td><span class="woocommerce-Price-amount amount"><bdi>450&nbsp;<span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&#8378;</span></bdi></span></td>
+		</tr>
+
+		
+		
+		
+		
+		
+		<tr class="order-total">
+			<th>Toplam</th>
+			<td><strong><span class="woocommerce-Price-amount amount"><bdi>450&nbsp;<span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">&#8378;</span></bdi></span></strong> </td>
+		</tr>
+
+		
+	</tfoot>
+</table>
+<div id="payment" class="woocommerce-checkout-payment">
+					<ul class="wc_payment_methods payment_methods methods" aria-label="Payment methods" data-preselected="yes">
+			<li class="wc_payment_method payment_method_salep_test">
+	<input id="payment_method_salep_test" type="radio" class="input-radio" name="payment_method" value="salep_test"  checked='checked' data-order_button_text="" />
+
+	<label for="payment_method_salep_test">
+		Test siparişi 	</label>
+			<div class="payment_box payment_method_salep_test" >
+			<p>Bu bir demo. Ödeme alınmaz, ürün gönderilmez.</p>
+		</div>
+	</li>
+		</ul>
+		<div class="form-row place-order">
+		
+
+			<div class="woocommerce-terms-and-conditions-wrapper">
+		<div class="woocommerce-privacy-policy-text"><p>Yazdıkların yalnızca bu demo sitenin veritabanında kalır.</p>
+</div>
+			</div>
+	
+		
+		<button type="submit" class="button alt" name="woocommerce_checkout_place_order" id="place_order" value="Test siparişi ver" data-value="Test siparişi ver">Test siparişi ver</button>
+		
+			</div>
+</div>
+	</div>
+
+	
+</form>
+
+</div>
+</div></article>
+	</main>
+<main data-view="hesap" data-body="wp-singular page-template-default page page-id-8 logged-in wp-theme-salep-demo theme-salep-demo woocommerce-account woocommerce-page woocommerce-dashboard woocommerce-no-js" hidden>
+	<article class="sheet"><h1 class="big">Hesabım</h1><div class="prose"><div class="woocommerce">
+<nav class="woocommerce-MyAccount-navigation" aria-label="Account pages">
+	<ul>
+					<li class="woocommerce-MyAccount-navigation-link woocommerce-MyAccount-navigation-link--dashboard is-active">
+				<a href="#giris" aria-current="page">
+					Özet				</a>
+			</li>
+					<li class="woocommerce-MyAccount-navigation-link woocommerce-MyAccount-navigation-link--orders">
+				<a href="#hesap" >
+					Siparişlerim				</a>
+			</li>
+					
+					<li class="woocommerce-MyAccount-navigation-link woocommerce-MyAccount-navigation-link--customer-logout">
+				<a href="#giris" >
+					Çıkış yap				</a>
+			</li>
+			</ul>
+</nav>
+
+
+<div class="woocommerce-MyAccount-content">
+	<div class="woocommerce-notices-wrapper"></div><div class="dash">
+	<div class="dash__hi"><h2>Merhaba</h2><p>Henüz siparişin yok. İlk fincan için rafa bakabilirsin.</p><a class="btn" href="#magaza">Ürünlere git</a></div>
+	<img class="art art--cup" src="img/fincan.webp" width="1100" height="1050" alt="" decoding="async" loading="lazy">	</div>
+</div>
+</div>
+</div></article>
+	</main>
+<main data-view="tesekkurler" data-body="woocommerce-checkout" hidden><article class="sheet"><h1 class="big">Sipariş</h1><div class="prose"><div class="woocommerce-order"></div></div></article></main>
+<footer class="foot">
+	<div class="foot__row">
+		<p>Bu bir ödev/demo sitesidir. Marka, fiyatlar ve yorumlar örnektir; satış yapılmaz.</p>
+		<ul class="menu"><li><a href="#magaza">Ürünler</a></li><li><a href="#tarifler">Tarifler</a></li><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="#iletisim">İletişim</a></li><li class="only-m"><a href="#giris">Giriş yap</a></li></ul>	</div>
+	<p class="foot__word" aria-hidden="true">Taşbuğu</p>
+</footer>
+
+<dialog class="drawer" aria-labelledby="sepet-baslik" data-lenis-prevent><div class="drawer__head"><h2 id="sepet-baslik">Sepetin</h2><button type="button" class="drawer__x" data-cart-close>Kapat</button></div><div class="widget_shopping_cart_content"><p>Sepetin boş.</p></div></dialog>
+<div class="sr" role="status" id="durum"></div>
+<script src="js/onizleme.js"></script><script src="js/shop.js"></script><script src="js/gsap.min.js"></script><script src="js/ScrollTrigger.min.js"></script><script src="js/lenis.min.js"></script><script src="js/motion.js"></script><script src="js/steam.js"></script>
+</body></html>
