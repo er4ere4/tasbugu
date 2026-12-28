@@ -1,6 +1,9 @@
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  // Ziyaretçi 'Animasyonları aç' dediyse cihazın hareketi azalt ayarı bu sitede uygulanmaz
+  const izin = (() => { try { return localStorage.getItem('hareket') === '1'; } catch { return false; } })();
+  document.documentElement.classList.toggle('hareket', izin);
+  const reduce = { get matches() { return !izin && matchMedia('(prefers-reduced-motion: reduce)').matches; } };
   const say = t => { $('#durum').textContent = t; };
   document.documentElement.classList.add('js');
 

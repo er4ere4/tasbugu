@@ -4,6 +4,14 @@
   gsap.registerPlugin(ScrollTrigger);
   ScrollTrigger.config({ ignoreMobileResize: true });
   const mm = gsap.matchMedia(), $ = s => document.querySelector(s);
+  // Cihazda hareketi azalt ya da veri tasarrufu açıksa site sakin açılır; ziyaretçi isterse düğmeyle filmi açar
+  const izin = (() => { try { return localStorage.getItem('hareket') === '1'; } catch { return false; } })(), saver = !!(navigator.connection && navigator.connection.saveData), HAREKET = izin ? 'all' : '(prefers-reduced-motion: no-preference)';
+  if ($('.hero') && (saver || matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    const b = document.createElement('button'); b.type = 'button';
+    b.className = izin ? 'motion-off' : 'btn motion-on'; b.textContent = izin ? 'Animasyonları kapat' : 'Animasyonları aç';
+    b.addEventListener('click', () => { try { izin ? localStorage.removeItem('hareket') : localStorage.setItem('hareket', '1'); } catch { return; } history.scrollRestoration = 'manual'; scrollTo(0, 0); location.reload(); });
+    (izin ? $('.foot__row p') : $('.hero')).append(' ', b);
+  }
   const base = window.SALEP_IMG ? SALEP_IMG.base : 'img/';
 
   // Her açılış karesinde etiketin ortası (x, y) ve büyüklüğü. Blender kamerasından hesaplandı (blender/sahne.py, cam_at).
@@ -56,7 +64,7 @@
   };
 
   // Her boyutta: yumuşak kaydırma ve hafif girişler
-  mm.add('(prefers-reduced-motion: no-preference)', () => {
+  mm.add(HAREKET, () => {
     const lenis = new Lenis({ lerp: 0.11, anchors: false });
     const raf = t => lenis.raf(t * 1000);
     const lock = e => (e.detail ? lenis.stop() : lenis.start());
@@ -95,13 +103,13 @@
     return () => { seq.stop(); story.classList.remove('story--live'); };
   };
   // Veri tasarrufu açıksa film yerine dört görsel gösterilir
-  const light = navigator.connection && navigator.connection.saveData;
+  const light = saver && !izin;
 
-  mm.add('(prefers-reduced-motion: no-preference) and (max-width: 820px)', () => {
+  mm.add(HAREKET + ' and (max-width: 820px)', () => {
     if ($('.story') && !light) return film('dikey', 75, 720, 1280, [50, 58, 40], 420);
   });
 
-  mm.add('(prefers-reduced-motion: no-preference) and (min-width: 821px)', () => {
+  mm.add(HAREKET + ' and (min-width: 821px)', () => {
     if (!$('.hero') || !$('.story') || light) return;
     const KAMERA = 32, cam = sequence($('.hero__seq'), 'acilis', KAMERA, LABEL), shot = { f: 0 };
     gsap.timeline({ scrollTrigger: { trigger: '.hero', start: 'top top', end: '+=150%', pin: true, scrub: 0.6 } })

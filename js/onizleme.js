@@ -24,7 +24,7 @@
     if (current === 'ana') homeY = scrollY;
     const d = $('.drawer'); if (d.open) d.close();
     paint();
-    if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(() => show(name)); else show(name);
+    if (document.startViewTransition && (document.documentElement.classList.contains('hareket') || !matchMedia('(prefers-reduced-motion: reduce)').matches)) document.startViewTransition(() => show(name)); else show(name);
   };
   addEventListener('hashchange', go);
   addEventListener('load', () => { go(); });
